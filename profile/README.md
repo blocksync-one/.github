@@ -10,7 +10,7 @@ Apps, games, AI agents and blockchain. From the idea to a product people use.
 |:--|:--|:--|
 | **Infra** | Servers of a blockchain network that never take a break, online since 2020 | Upgrading a system that is not allowed to stop, while it runs |
 | **[Hubra](https://hubra.app)** | An app where people deposit digital coins and earn rewards | The money always stays in the user’s hands |
-| **[Vegeta](https://vegeta.blocksync.one)** | Say the workout and it logs itself. Coming soon | Turning one spoken sentence into sets, reps, weight and calories |
+| **[Vegeta](https://vegeta.fit)** | Say the workout and it logs itself. Coming soon | Turning one spoken sentence into sets, reps, weight and calories |
 | **[Rivalhold](https://rivalhold.fun)** | Live rune battles, one on one. Coming soon | Two phones far apart must see the same fight at the same moment |
 | **[Lidor](https://lidor.blocksync.one)** | A marketing person for small businesses, on WhatsApp | Letting AI manage a real budget, and never spend without a yes |
 
