@@ -12,7 +12,7 @@ Apps, games, AI agents and blockchain. From the idea to a product people use.
 | **[Hubra](https://hubra.app)** | An app where people deposit digital coins and earn rewards | The money always stays in the user’s hands |
 | **[Vegeta](https://vegeta.fit)** | Say the workout and it logs itself. Coming soon | Turning one spoken sentence into sets, reps, weight and calories |
 | **[Rivalhold](https://rivalhold.fun)** | Live rune battles, one on one. Coming soon | Two phones far apart must see the same fight at the same moment |
-| **[Lidor](https://lidor.blocksync.one)** | A marketing person for small businesses, on WhatsApp | Letting AI manage a real budget, and never spend without a yes |
+| **[Lidor](https://heylidor.com)** | A marketing person for small businesses, on WhatsApp | Letting AI manage a real budget, and never spend without a yes |
 
 <div dir="rtl">
 
